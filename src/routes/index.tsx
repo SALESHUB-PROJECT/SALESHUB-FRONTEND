@@ -30,7 +30,6 @@ const logoSrc = "/heroes-one-logo.webp";
 import { LanguageMenu } from "@/components/site/LanguageMenu";
 import { SovereigntySection } from "@/components/site/SovereigntySection";
 import homeBackground from "@/assets/saleshub-home-background.jpg";
-import commandCenterPreview from "@/assets/centre-commandement-ia.png.asset.json";
 import agentPortraits from "@/assets/ai-agent-portraits.jpg";
 import teamCollaboration from "@/assets/team-collaboration.jpg";
 import agentArcher from "@/assets/2a1dfe43-a9e4-4249-9fa8-0045331666c8.png";
@@ -272,27 +271,6 @@ function LandingPage() {
               </div>
             </div>
           </div>
-        </div>
-
-        <div className="home-crm-zone relative px-5 pb-10 pt-4 sm:pt-5 lg:px-8 lg:pb-14 lg:pt-6">
-          <figure
-            className="home-crm-preview relative mx-auto w-full max-w-3xl pb-7 sm:max-w-4xl sm:pb-8 lg:max-w-5xl lg:pb-9"
-            aria-label={t.a11y.commandCenter}
-          >
-            <div
-              className="home-crm-halo absolute -inset-x-3 -bottom-2 top-6 rounded-[2rem]"
-              aria-hidden="true"
-            />
-            <div className="home-crm-desktop relative z-10 overflow-hidden rounded-lg border border-border/80 bg-card shadow-2xl shadow-primary/18">
-              <img
-                src={commandCenterPreview.url}
-                alt={t.a11y.commandCenter}
-                width={1671}
-                height={941}
-                className="w-full object-contain"
-              />
-            </div>
-          </figure>
         </div>
       </section>
 
