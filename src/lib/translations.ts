@@ -6,7 +6,8 @@
 import { commercialPolicy } from "@/lib/commercial-policy";
 
 export type BillingCycle = "monthly" | "annual" | "biennial";
-export type LanguageCode = "fr" | "en" | "zh" | "hi" | "es" | "ar" | "pt" | "ru" | "ja" | "de" | "he";
+export type LanguageCode =
+  "fr" | "en" | "zh" | "hi" | "es" | "ar" | "pt" | "ru" | "ja" | "de" | "he";
 
 export const billingCycles: BillingCycle[] = ["monthly", "annual", "biennial"];
 
@@ -36,6 +37,7 @@ export const fr = {
     crmDesktop: "Interface desktop du CRM Heroes One",
     crmMobile: "Interface mobile du CRM Heroes One",
     crmAnalytics: "Tableau de bord analytique Heroes One",
+    commandCenter: "Centre de commandement IA Heroes One",
     integrationList: "Applications connectées à Heroes One",
     logo: "Logo",
     agentPortrait: "Portrait de",
@@ -259,7 +261,9 @@ export const fr = {
       {
         name: "Solo",
         desc: "Indépendant et découverte",
-        features: [`Toutes les options et API incluses et offertes, ${commercialPolicy.solo.contacts} leads, prospects, clients inclus`],
+        features: [
+          `Toutes les options et API incluses et offertes, ${commercialPolicy.solo.contacts} leads, prospects, clients inclus`,
+        ],
       },
       {
         name: "TPE",
@@ -269,7 +273,11 @@ export const fr = {
       {
         name: "ETI / Groupe",
         desc: "Plus de 50 salariés",
-        features: ["Responsable intégration dédié", "Serveur indépendant", "Audit offert préalable"],
+        features: [
+          "Responsable intégration dédié",
+          "Serveur indépendant",
+          "Audit offert préalable",
+        ],
       },
     ],
   },
@@ -367,7 +375,8 @@ export const translations: Record<LanguageCode, Translation> = {
       title: "Heroes One | All-in-one AI CRM",
       description:
         "Automate prospecting, qualification, quotes, and collection with unlimited AI agents available 24/7.",
-      ogDescription: "Unlimited AI agents to automate your sales cycle, from first contact to payment.",
+      ogDescription:
+        "Unlimited AI agents to automate your sales cycle, from first contact to payment.",
     },
     nav: {
       agents: "Unlimited AI agents",
@@ -386,6 +395,7 @@ export const translations: Record<LanguageCode, Translation> = {
       crmDesktop: "Heroes One CRM desktop interface",
       crmMobile: "Heroes One CRM mobile interface",
       crmAnalytics: "Heroes One analytics dashboard",
+      commandCenter: "Heroes One AI Command Center",
       integrationList: "Applications connected to Heroes One",
       logo: "Logo",
       agentPortrait: "Portrait of",
@@ -609,7 +619,9 @@ export const translations: Record<LanguageCode, Translation> = {
         {
           name: "Solo",
           desc: "Independent and discovery",
-          features: ["All options and APIs included free of charge, 1000 leads, prospects and customers included"],
+          features: [
+            "All options and APIs included free of charge, 1000 leads, prospects and customers included",
+          ],
         },
         {
           name: "Small Business",
@@ -619,7 +631,11 @@ export const translations: Record<LanguageCode, Translation> = {
         {
           name: "Mid-market / Group",
           desc: "More than 50 employees",
-          features: ["Dedicated integration manager", "Independent server", "Free preliminary audit"],
+          features: [
+            "Dedicated integration manager",
+            "Independent server",
+            "Free preliminary audit",
+          ],
         },
       ],
     },
@@ -710,8 +726,7 @@ export const translations: Record<LanguageCode, Translation> = {
     label: "中文",
     seo: {
       title: "Heroes One | 一体化 AI CRM",
-      description:
-        "使用 Heroes One 的 无限 AI 助手全天候自动完成获客、资格判断、报价和收款。",
+      description: "使用 Heroes One 的 无限 AI 助手全天候自动完成获客、资格判断、报价和收款。",
       ogDescription: "无限 AI 助手自动化您的销售周期，从首次联系到付款。",
     },
     nav: {
@@ -731,6 +746,7 @@ export const translations: Record<LanguageCode, Translation> = {
       crmDesktop: "Heroes One CRM 桌面界面",
       crmMobile: "Heroes One CRM 移动界面",
       crmAnalytics: "Heroes One 分析仪表板",
+      commandCenter: "Heroes One AI 指挥中心",
       integrationList: "连接到 Heroes One 的应用",
       logo: "标志",
       agentPortrait: "头像",
@@ -1038,7 +1054,8 @@ export const translations: Record<LanguageCode, Translation> = {
       title: "Heroes One | ऑल-इन-वन AI CRM",
       description:
         "Heroes One के असीमित AI एजेंट के साथ prospecting, qualification, quotes और collections को 24/7 ऑटोमेट करें।",
-      ogDescription: "पहले संपर्क से भुगतान तक, आपके sales cycle को ऑटोमेट करने वाले असीमित AI एजेंट।",
+      ogDescription:
+        "पहले संपर्क से भुगतान तक, आपके sales cycle को ऑटोमेट करने वाले असीमित AI एजेंट।",
     },
     nav: {
       agents: "असीमित AI एजेंट",
@@ -1057,6 +1074,7 @@ export const translations: Record<LanguageCode, Translation> = {
       crmDesktop: "Heroes One CRM desktop interface",
       crmMobile: "Heroes One CRM mobile interface",
       crmAnalytics: "Heroes One analytics dashboard",
+      commandCenter: "Heroes One AI कमांड सेंटर",
       integrationList: "Heroes One से जुड़े ऐप्स",
       logo: "लोगो",
       agentPortrait: "पोर्ट्रेट",
@@ -1403,6 +1421,7 @@ export const translations: Record<LanguageCode, Translation> = {
       crmDesktop: "Interfaz de escritorio del CRM Heroes One",
       crmMobile: "Interfaz móvil del CRM Heroes One",
       crmAnalytics: "Panel analítico de Heroes One",
+      commandCenter: "Centro de mando de IA de Heroes One",
       integrationList: "Aplicaciones conectadas a Heroes One",
       logo: "Logo",
       agentPortrait: "Retrato de",
@@ -1633,7 +1652,9 @@ export const translations: Record<LanguageCode, Translation> = {
         {
           name: "Solo",
           desc: "Independiente y descubrimiento",
-          features: ["Todas las opciones y API incluidas y gratuitas, 1000 leads, prospectos y clientes incluidos"],
+          features: [
+            "Todas las opciones y API incluidas y gratuitas, 1000 leads, prospectos y clientes incluidos",
+          ],
         },
         {
           name: "Pequeña empresa",
@@ -1643,7 +1664,11 @@ export const translations: Record<LanguageCode, Translation> = {
         {
           name: "Empresa / Grupo",
           desc: "Más de 50 empleados",
-          features: ["Responsable de integración dedicado", "Servidor independiente", "Auditoría previa gratuita"],
+          features: [
+            "Responsable de integración dedicado",
+            "Servidor independiente",
+            "Auditoría previa gratuita",
+          ],
         },
       ],
     },
@@ -1755,6 +1780,7 @@ export const translations: Record<LanguageCode, Translation> = {
       crmDesktop: "واجهة سطح المكتب لـ CRM Heroes One",
       crmMobile: "واجهة الهاتف لـ CRM Heroes One",
       crmAnalytics: "لوحة التحليلات في Heroes One",
+      commandCenter: "مركز قيادة الذكاء الاصطناعي في Heroes One",
       integrationList: "التطبيقات المتصلة بـ Heroes One",
       logo: "شعار",
       agentPortrait: "صورة",
@@ -2087,6 +2113,7 @@ export const translations: Record<LanguageCode, Translation> = {
       crmDesktop: "Interface desktop do CRM Heroes One",
       crmMobile: "Interface mobile do CRM Heroes One",
       crmAnalytics: "Painel analítico do Heroes One",
+      commandCenter: "Central de comando de IA da Heroes One",
       integrationList: "Aplicativos conectados ao Heroes One",
       logo: "Logo",
       agentPortrait: "Retrato de",
@@ -2321,7 +2348,9 @@ export const translations: Record<LanguageCode, Translation> = {
         {
           name: "Solo",
           desc: "Independente e descoberta",
-          features: ["Todas as opções e APIs incluídas e gratuitas, 1000 leads, prospectos e clientes incluídos"],
+          features: [
+            "Todas as opções e APIs incluídas e gratuitas, 1000 leads, prospectos e clientes incluídos",
+          ],
         },
         {
           name: "Pequena empresa",
@@ -2331,7 +2360,11 @@ export const translations: Record<LanguageCode, Translation> = {
         {
           name: "Empresa / Grupo",
           desc: "Mais de 50 funcionários",
-          features: ["Responsável de integração dedicado", "Servidor independente", "Auditoria prévia gratuita"],
+          features: [
+            "Responsável de integração dedicado",
+            "Servidor independente",
+            "Auditoria prévia gratuita",
+          ],
         },
       ],
     },
@@ -2424,7 +2457,8 @@ export const translations: Record<LanguageCode, Translation> = {
       title: "Heroes One | CRM с ИИ все в одном",
       description:
         "Автоматизируйте поиск клиентов, квалификацию, предложения и взыскание с неограниченными ИИ-агентами Heroes One, доступными 24/7.",
-      ogDescription: "Неограниченные ИИ-агенты автоматизируют ваш цикл продаж от первого контакта до оплаты.",
+      ogDescription:
+        "Неограниченные ИИ-агенты автоматизируют ваш цикл продаж от первого контакта до оплаты.",
     },
     nav: {
       agents: "Неограниченные ИИ-агенты",
@@ -2443,6 +2477,7 @@ export const translations: Record<LanguageCode, Translation> = {
       crmDesktop: "Десктопный интерфейс CRM Heroes One",
       crmMobile: "Мобильный интерфейс CRM Heroes One",
       crmAnalytics: "Аналитическая панель Heroes One",
+      commandCenter: "Центр управления ИИ Heroes One",
       integrationList: "Приложения, подключенные к Heroes One",
       logo: "Логотип",
       agentPortrait: "Портрет",
@@ -2662,7 +2697,9 @@ export const translations: Record<LanguageCode, Translation> = {
         {
           name: "Solo",
           desc: "Для самостоятельной работы и знакомства",
-          features: ["Все опции и API включены бесплатно, 1000 лидов, потенциальных клиентов и клиентов включены"],
+          features: [
+            "Все опции и API включены бесплатно, 1000 лидов, потенциальных клиентов и клиентов включены",
+          ],
         },
         {
           name: "Малый бизнес",
@@ -2672,7 +2709,11 @@ export const translations: Record<LanguageCode, Translation> = {
         {
           name: "Средний бизнес / Группа",
           desc: "Более 50 сотрудников",
-          features: ["Выделенный руководитель интеграции", "Независимый сервер", "Бесплатный предварительный аудит"],
+          features: [
+            "Выделенный руководитель интеграции",
+            "Независимый сервер",
+            "Бесплатный предварительный аудит",
+          ],
         },
       ],
     },
@@ -2784,6 +2825,7 @@ export const translations: Record<LanguageCode, Translation> = {
       crmDesktop: "Heroes One CRMデスクトップ画面",
       crmMobile: "Heroes One CRMモバイル画面",
       crmAnalytics: "Heroes One分析ダッシュボード",
+      commandCenter: "Heroes One AIコマンドセンター",
       integrationList: "Heroes Oneに接続されたアプリ",
       logo: "ロゴ",
       agentPortrait: "ポートレート",
@@ -2999,7 +3041,9 @@ export const translations: Record<LanguageCode, Translation> = {
         {
           name: "Solo",
           desc: "個人利用とお試し",
-          features: ["すべてのオプションとAPIが無料で含まれ、1000件のリード、見込み客、顧客を含みます"],
+          features: [
+            "すべてのオプションとAPIが無料で含まれ、1000件のリード、見込み客、顧客を含みます",
+          ],
         },
         {
           name: "小規模企業",
@@ -3117,6 +3161,7 @@ export const translations: Record<LanguageCode, Translation> = {
       crmDesktop: "Desktop-Oberfläche des Heroes One CRM",
       crmMobile: "Mobile Oberfläche des Heroes One CRM",
       crmAnalytics: "Analytics-Dashboard von Heroes One",
+      commandCenter: "Heroes One KI-Kommandozentrum",
       integrationList: "Mit Heroes One verbundene Anwendungen",
       logo: "Logo",
       agentPortrait: "Porträt von",
@@ -3340,7 +3385,9 @@ export const translations: Record<LanguageCode, Translation> = {
         {
           name: "Solo",
           desc: "Selbstständig und Einstieg",
-          features: ["Alle Optionen und APIs kostenlos enthalten, 1000 Leads, Interessenten und Kunden inklusive"],
+          features: [
+            "Alle Optionen und APIs kostenlos enthalten, 1000 Leads, Interessenten und Kunden inklusive",
+          ],
         },
         {
           name: "Kleinunternehmen",
@@ -3350,7 +3397,11 @@ export const translations: Record<LanguageCode, Translation> = {
         {
           name: "Mittelstand / Gruppe",
           desc: "Mehr als 50 Mitarbeitende",
-          features: ["Dedizierter Integrationsmanager", "Unabhängiger Server", "Kostenloses Voraudit"],
+          features: [
+            "Dedizierter Integrationsmanager",
+            "Unabhängiger Server",
+            "Kostenloses Voraudit",
+          ],
         },
       ],
     },
@@ -3438,490 +3489,431 @@ export const translations: Record<LanguageCode, Translation> = {
     },
   },
   he: {
-    "label": "עברית",
-    "seo": {
-      "title": "Heroes One | ה-CRM מבוסס AI הכל-באחד",
-      "description": "אוטומציה מלאה של איתור לידים, הסמכה, הצעות מחיר וגבייה עם סוכני AI ללא הגבלה מבית Heroes One הזמינים 24/7.",
-      "ogDescription": "סוכני AI ללא הגבלה לאוטומציה מלאה של מחזור המכירות שלכם, מהפנייה הראשונה ועד לתשלום."
+    label: "עברית",
+    seo: {
+      title: "Heroes One | ה-CRM מבוסס AI הכל-באחד",
+      description:
+        "אוטומציה מלאה של איתור לידים, הסמכה, הצעות מחיר וגבייה עם סוכני AI ללא הגבלה מבית Heroes One הזמינים 24/7.",
+      ogDescription:
+        "סוכני AI ללא הגבלה לאוטומציה מלאה של מחזור המכירות שלכם, מהפנייה הראשונה ועד לתשלום.",
     },
-    "nav": {
-      "agents": "סוכני AI ללא הגבלה",
-      "results": "תוצאות",
-      "compare": "השוואה",
-      "partners": "שותפים",
-      "pricing": "מחירים"
+    nav: {
+      agents: "סוכני AI ללא הגבלה",
+      results: "תוצאות",
+      compare: "השוואה",
+      partners: "שותפים",
+      pricing: "מחירים",
     },
-    "a11y": {
-      "home": "Heroes One - דף הבית",
-      "primaryNavigation": "ניווט ראשי",
-      "chooseLanguage": "בחירת שפה",
-      "openMenu": "פתיחת תפריט",
-      "close": "סגירה",
-      "crmPreview": "תצוגה מקדימה של Heroes One CRM",
-      "crmDesktop": "ממשק שולחן עבודה של Heroes One CRM",
-      "crmMobile": "ממשק מובייל של Heroes One CRM",
-      "crmAnalytics": "לוח מדדים ואנליטיקה Heroes One",
-      "integrationList": "אפליקציות מחוברות ל-Heroes One",
-      "logo": "Logo",
-      "agentPortrait": "דיוקן של",
-      "fiveStars": "5 כוכבים"
+    a11y: {
+      home: "Heroes One - דף הבית",
+      primaryNavigation: "ניווט ראשי",
+      chooseLanguage: "בחירת שפה",
+      openMenu: "פתיחת תפריט",
+      close: "סגירה",
+      crmPreview: "תצוגה מקדימה של Heroes One CRM",
+      crmDesktop: "ממשק שולחן עבודה של Heroes One CRM",
+      crmMobile: "ממשק מובייל של Heroes One CRM",
+      crmAnalytics: "לוח מדדים ואנליטיקה Heroes One",
+      commandCenter: "מרכז הפיקוד של AI של Heroes One",
+      integrationList: "אפליקציות מחוברות ל-Heroes One",
+      logo: "Logo",
+      agentPortrait: "דיוקן של",
+      fiveStars: "5 כוכבים",
     },
-    "hero": {
-      "badge": "זמין ב-11 שפות",
-      "title": "CRM עם כוחות על",
-      "subtitle": "צוות ה-AI שמצמיח את העסק שלכם בזמן שאתם מנהלים אותו.",
-      "primaryCta": "התחילו בחינם",
-      "secondaryCta": "תיאום דמו",
-      "proofs": [
+    hero: {
+      badge: "זמין ב-11 שפות",
+      title: "CRM עם כוחות על",
+      subtitle: "צוות ה-AI שמצמיח את העסק שלכם בזמן שאתם מנהלים אותו.",
+      primaryCta: "התחילו בחינם",
+      secondaryCta: "תיאום דמו",
+      proofs: [
         "סוכני AI חינמיים ובלתי מוגבלים",
         "תקשורת מאוחדת (מייל, SMS, שיחות, ...)",
         "אוטומציה מלאה (דיוור, הזמנות, PDF, ...)",
         "הטמעה מהירה בפחות מ-10 דקות",
-        "יותר מ-2 מיליון משתמשים מרוצים ב-52 מדינות"
-      ]
-    },
-    "agentsSection": {
-      "kicker": "הצוות הווירטואלי שלכם",
-      "title": "ה-AI שלוקח אחריות על המשימות ומאיץ את המכירות שלכם.",
-      "text": "כל סוכן מייצר אוטומציה למשימה מוגדרת: איתור לידים, מענה ללקוחות, כתיבת תוכן, פולו-אפ, גיוס עובדים או מעקב מתחרים. הצוותים שלכם חוסכים זמן, שומרים על שליטה מלאה בהחלטות ומתקדמים עם עוזר אישי הזמין 24/7.",
-      "count": "08",
-      "expertise": "תחומי מומחיות ייעודיים",
-      "items": [
-        {
-          "name": "Archer",
-          "role": "איתור לידים",
-          "description": "מזהה את החברות בעלות הסבירות הגבוהה ביותר לרכישה ומכין פנייה מותאמת אישית לכל מקבל החלטות.",
-          "kpi": "+50 לידים/שבוע"
-        },
-        {
-          "name": "Lyra",
-          "role": "אימון אנשי מכירות",
-          "description": "מקשיבה לשיחות בזמן אמת, מציעה את השאלה הבאה ועוזרת לכל איש מכירות להשתפר משיחה לשיחה.",
-          "kpi": "+15% פגישות"
-        },
-        {
-          "name": "Atlas",
-          "role": "שירות וקשרי לקוחות",
-          "description": "עונה לפניות שוטפות יום ולילה, ומעביר את הטיפול לגורם המתאים כאשר נדרשת התערבות אנושית.",
-          "kpi": "80% נפתרו"
-        },
-        {
-          "name": "Mentor",
-          "role": "כתיבה וניסוח",
-          "description": "הופך את ההערות שלכם למיילים, סיכומי פגישות והצעות מחיר חדות ומדויקות בטון המותג שלכם.",
-          "kpi": "15- שעות הזנה"
-        },
-        {
-          "name": "Tenax",
-          "role": "גבייה וניהול חובות",
-          "description": "מבצע תזכורות תשלום ברגישות ובהתאם להיסטוריית הלקוח, ומתריע במצבים המחייבים שיחה אישית.",
-          "kpi": "+25% גבייה חוזרת"
-        },
-        {
-          "name": "Legio",
-          "role": "גיוס עובדים",
-          "description": "מאתר פרופילים רלוונטיים, מכין את הראיונות ומרכז את המשובים של הצוות שלכם.",
-          "kpi": "פי 4 מהר יותר"
-        },
-        {
-          "name": "Argus",
-          "role": "מודיעין עסקי ותחרותי",
-          "description": "עוקב אחר השווקים ולקוחות המפתח שלכם כדי להציף איתותים קריטיים בזמן הנכון.",
-          "kpi": "0 הזדמנויות שהוחמצו"
-        },
-        {
-          "name": "Mythos",
-          "role": "חשיפה ומיתוג",
-          "description": "מתרגם את המומחיות שלכם לתוכן בעל ערך ועקביות כדי לבנות אמון עוד לפני השיחה הראשונה.",
-          "kpi": "+40% תנועה"
-        }
-      ]
-    },
-    "integrations": {
-      "kicker": "אינטגרציות מחוברות",
-      "title": "כל הכלים שלכם מחוברים ל-Heroes One CRM.",
-      "text": "טלפוניה, דוא\"ל, SMS, אוטומציות ומיפוי מסתנכרנים במרחב אחד כדי שכל אינטראקציה תישמר במקום הנכון."
-    },
-    "partners": {
-      "kicker": "תוכנית שותפים",
-      "title": "הכשירו את הצוותים שלכם והפכו למטמיעי Heroes One מוסמכים.",
-      "text": "שלוש רמות הסמכה ללימוד חיבור Heroes One למערכות הלקוח, הבניית נתונים ואספקת אינטגרציות אמינות בסטנדרט מקצועי מוביל. ההדרכות, ההסמכות והגישה בחינם וללא הגבלה.",
-      "stats": [
-        {
-          "value": "3",
-          "label": "הכשרות"
-        },
-        {
-          "value": "AI",
-          "label": "CRM וסוכנים"
-        },
-        {
-          "value": "API",
-          "label": "API ואינטגרציות"
-        }
+        "יותר מ-2 מיליון משתמשים מרוצים ב-52 מדינות",
       ],
-      "cta": "הצטרפו כשותפים",
-      "levels": [
-        {
-          "level": "רמה 1",
-          "title": "מטמיע מוסמך",
-          "duration": "יסודות ה-CRM",
-          "text": "הגדרת סביבת Heroes One, חיבור הערוצים החיוניים ומסירת סביבת עבודה ראשונה ונקייה לצוות המכירות.",
-          "points": [
-            "הגדרות CRM ראשוניות",
-            "מיילים, שיחות ו-SMS",
-            "ייבוא ואיכות נתונים"
-          ]
-        },
-        {
-          "level": "רמה 2",
-          "title": "ארכיטקט אינטגרציות",
-          "duration": "אוטומציה מתקדמת",
-          "text": "בניית תרחישים חוצי-מערכות, הבטחת אמינות זרימת המידע והתאמת Heroes One לתהליכים העסקיים של הלקוח.",
-          "points": [
-            "תהליכי עבודה Zapier / API",
-            "סנכרון בין אפליקציות",
-            "הרשאות ואבטחה"
-          ]
-        },
-        {
-          "level": "רמה 3",
-          "title": "מומחה הטמעה",
-          "duration": "הסמכת פרימיום",
-          "text": "ניהול פריסות מורכבות עם תהליכי ממשל (Governance), הדרכת צוותים ואופטימיזציה של סוכני AI בשווקים מרובים.",
-          "points": [
-            "הטמעה רב-צוותית",
-            "סוכני AI בהתאמה אישית",
-            "ביקורת וליווי צמוד"
-          ]
-        }
-      ]
     },
-    "collaboration": {
-      "kicker": "מותאם לצוותים בעולם האמיתי",
-      "title": "יותר מ-CRM, שותף אמיתי לצמיחה.",
-      "text": "Heroes One מרכז את התקשורת, סדרי העדיפויות והפעולות הבאות במקום אחד. כולם יודעים למי לחזור, למה ועם איזה רקע – בלי לבזבז ימים שלמים על מילוי כרטיסי לקוח.",
-      "blocks": [
+    agentsSection: {
+      kicker: "הצוות הווירטואלי שלכם",
+      title: "ה-AI שלוקח אחריות על המשימות ומאיץ את המכירות שלכם.",
+      text: "כל סוכן מייצר אוטומציה למשימה מוגדרת: איתור לידים, מענה ללקוחות, כתיבת תוכן, פולו-אפ, גיוס עובדים או מעקב מתחרים. הצוותים שלכם חוסכים זמן, שומרים על שליטה מלאה בהחלטות ומתקדמים עם עוזר אישי הזמין 24/7.",
+      count: "08",
+      expertise: "תחומי מומחיות ייעודיים",
+      items: [
         {
-          "title": "בינה מלאכותית שמסייעת",
-          "text": "מכינה, מסכמת וממליצה. הצוותים שלכם מאשרים את ההחלטות החשובות ושומרים על הקשר האישי."
+          name: "Archer",
+          role: "איתור לידים",
+          description:
+            "מזהה את החברות בעלות הסבירות הגבוהה ביותר לרכישה ומכין פנייה מותאמת אישית לכל מקבל החלטות.",
+          kpi: "+50 לידים/שבוע",
         },
         {
-          "title": "תמונת מצב משותפת",
-          "text": "שיווק, מכירות ושירות לקוחות פועלים מתוך אותה היסטוריה בדיוק, המתורגמת לשפת האם של כל אחד."
-        }
+          name: "Lyra",
+          role: "אימון אנשי מכירות",
+          description:
+            "מקשיבה לשיחות בזמן אמת, מציעה את השאלה הבאה ועוזרת לכל איש מכירות להשתפר משיחה לשיחה.",
+          kpi: "+15% פגישות",
+        },
+        {
+          name: "Atlas",
+          role: "שירות וקשרי לקוחות",
+          description:
+            "עונה לפניות שוטפות יום ולילה, ומעביר את הטיפול לגורם המתאים כאשר נדרשת התערבות אנושית.",
+          kpi: "80% נפתרו",
+        },
+        {
+          name: "Mentor",
+          role: "כתיבה וניסוח",
+          description:
+            "הופך את ההערות שלכם למיילים, סיכומי פגישות והצעות מחיר חדות ומדויקות בטון המותג שלכם.",
+          kpi: "15- שעות הזנה",
+        },
+        {
+          name: "Tenax",
+          role: "גבייה וניהול חובות",
+          description:
+            "מבצע תזכורות תשלום ברגישות ובהתאם להיסטוריית הלקוח, ומתריע במצבים המחייבים שיחה אישית.",
+          kpi: "+25% גבייה חוזרת",
+        },
+        {
+          name: "Legio",
+          role: "גיוס עובדים",
+          description: "מאתר פרופילים רלוונטיים, מכין את הראיונות ומרכז את המשובים של הצוות שלכם.",
+          kpi: "פי 4 מהר יותר",
+        },
+        {
+          name: "Argus",
+          role: "מודיעין עסקי ותחרותי",
+          description: "עוקב אחר השווקים ולקוחות המפתח שלכם כדי להציף איתותים קריטיים בזמן הנכון.",
+          kpi: "0 הזדמנויות שהוחמצו",
+        },
+        {
+          name: "Mythos",
+          role: "חשיפה ומיתוג",
+          description:
+            "מתרגם את המומחיות שלכם לתוכן בעל ערך ועקביות כדי לבנות אמון עוד לפני השיחה הראשונה.",
+          kpi: "+40% תנועה",
+        },
       ],
-      "imageAlt": "צוות מכירות מקיים דיון סביב מערכת ה-CRM",
-      "captionLead": "מבט אחד מרכזי",
-      "captionText": "למעקב אחר השיחה, ההחלטות והשלב הבא."
     },
-    "results": {
-      "kicker": "ההבטחה שלנו",
-      "title": "מליד ועד תשלום, במערכת אחת אחודה.",
-      "text": "הסוכנים משיבים, מסמיכים, מאתרים לקוחות, כותבים, מגייסים ועושים פולו-אפ – בזמן שהצוות שלכם מתמקד בסגירת עסקאות.",
-      "steps": [
-        {
-          "number": "01",
-          "title": "ליד חדש נכנס",
-          "text": "פרסום, אתר או LinkedIn"
-        },
-        {
-          "number": "02",
-          "title": "פנייה ראשונה תוך פחות מ-2 דקות",
-          "text": "הודעה מותאמת אישית"
-        },
-        {
-          "number": "03",
-          "title": "הסמכת ליד",
-          "text": "ציון (Score) המחושב בזמן אמת"
-        },
-        {
-          "number": "04",
-          "title": "הצעת מחיר ב-30 שניות",
-          "text": "מסמך שנוצר אוטומטית"
-        },
-        {
-          "number": "05",
-          "title": "שולם ונגבה",
-          "text": "מעקב אוטומטי"
-        }
-      ],
-      "stats": [
-        {
-          "value": "39 000 €",
-          "label": "נחסכים / לאיש מכירות / בשנה"
-        },
-        {
-          "value": "+30%",
-          "label": "המרה מליד למכירה"
-        },
-        {
-          "value": "+15%",
-          "label": "פגישות שנקבעו / שיחות"
-        },
-        {
-          "value": "50+",
-          "label": "לידים מוסמכים / שבוע"
-        }
-      ],
-      "note": "יעדים מתוך המצגת המסחרית, למדידה והתאמה בהתאם לשימוש בפועל."
+    integrations: {
+      kicker: "אינטגרציות מחוברות",
+      title: "כל הכלים שלכם מחוברים ל-Heroes One CRM.",
+      text: 'טלפוניה, דוא"ל, SMS, אוטומציות ומיפוי מסתנכרנים במרחב אחד כדי שכל אינטראקציה תישמר במקום הנכון.',
     },
-    "compare": {
-      "kicker": "השוואת שוק",
-      "title": "למה Heroes One משנה את כללי המשחק",
-      "text": "פלטפורמה מאוחדת במקום אוסף של כלים מבוזרים ותוספים.",
-      "headers": [
-        "יכולת",
-        "Heroes One",
-        "Salesforce",
-        "HubSpot",
-        "Pipedrive"
+    partners: {
+      kicker: "תוכנית שותפים",
+      title: "הכשירו את הצוותים שלכם והפכו למטמיעי Heroes One מוסמכים.",
+      text: "שלוש רמות הסמכה ללימוד חיבור Heroes One למערכות הלקוח, הבניית נתונים ואספקת אינטגרציות אמינות בסטנדרט מקצועי מוביל. ההדרכות, ההסמכות והגישה בחינם וללא הגבלה.",
+      stats: [
+        {
+          value: "3",
+          label: "הכשרות",
+        },
+        {
+          value: "AI",
+          label: "CRM וסוכנים",
+        },
+        {
+          value: "API",
+          label: "API ואינטגרציות",
+        },
       ],
-      "rows": [
-        [
-          "CRM שלם ומובנה",
-          "✓",
-          "✓",
-          "✓",
-          "✓"
-        ],
-        [
-          "סוכני AI ללא הגבלה",
-          "✓",
-          "חלקי",
-          "חלקי",
-          "חלקי"
-        ],
-        [
-          "אפס הזנה ידנית",
-          "✓",
-          "חלקי",
-          "חלקי",
-          "חלקי"
-        ],
-        [
-          "אימון ומשוב בלייב במהלך שיחות",
-          "✓",
-          "חלקי",
-          "חלקי",
-          "—"
-        ],
-        [
-          "התחלת עבודה תוך פחות מ-10 דקות",
-          "✓",
-          "—",
-          "חלקי",
-          "חלקי"
-        ],
-        [
-          "תוכנית חינמית ללא צורך בכרטיס אשראי",
-          "✓",
-          "—",
-          "חלקי",
-          "—"
-        ]
+      cta: "הצטרפו כשותפים",
+      levels: [
+        {
+          level: "רמה 1",
+          title: "מטמיע מוסמך",
+          duration: "יסודות ה-CRM",
+          text: "הגדרת סביבת Heroes One, חיבור הערוצים החיוניים ומסירת סביבת עבודה ראשונה ונקייה לצוות המכירות.",
+          points: ["הגדרות CRM ראשוניות", "מיילים, שיחות ו-SMS", "ייבוא ואיכות נתונים"],
+        },
+        {
+          level: "רמה 2",
+          title: "ארכיטקט אינטגרציות",
+          duration: "אוטומציה מתקדמת",
+          text: "בניית תרחישים חוצי-מערכות, הבטחת אמינות זרימת המידע והתאמת Heroes One לתהליכים העסקיים של הלקוח.",
+          points: ["תהליכי עבודה Zapier / API", "סנכרון בין אפליקציות", "הרשאות ואבטחה"],
+        },
+        {
+          level: "רמה 3",
+          title: "מומחה הטמעה",
+          duration: "הסמכת פרימיום",
+          text: "ניהול פריסות מורכבות עם תהליכי ממשל (Governance), הדרכת צוותים ואופטימיזציה של סוכני AI בשווקים מרובים.",
+          points: ["הטמעה רב-צוותית", "סוכני AI בהתאמה אישית", "ביקורת וליווי צמוד"],
+        },
       ],
-      "note": "השוואה אינדיקטיבית על בסיס מידע פומבי מתוך החומר השיווקי ל-2025/2026. יש לאמת לפני פרסום."
     },
-    "security": {
-      "kicker": "אבטחה ותאימות",
-      "title": "אבטחה המיועדת להגנה על נתוני מכירות רגישים.",
-      "text": "Heroes One מרכז את התקשורת, הלידים והיסטוריית הלקוחות עם בקרות גישה מחמירות, תיעוד מלא וארכיטקטורה המותאמת לסטנדרטים הארגוניים המחמירים ביותר.",
-      "badges": [
-        "GDPR / RGPD",
-        "SOC 2 ready",
-        "AES-256",
-        "ISO 27001 ready",
-        "SSO",
-        "יומני ביקורת"
+    collaboration: {
+      kicker: "מותאם לצוותים בעולם האמיתי",
+      title: "יותר מ-CRM, שותף אמיתי לצמיחה.",
+      text: "Heroes One מרכז את התקשורת, סדרי העדיפויות והפעולות הבאות במקום אחד. כולם יודעים למי לחזור, למה ועם איזה רקע – בלי לבזבז ימים שלמים על מילוי כרטיסי לקוח.",
+      blocks: [
+        {
+          title: "בינה מלאכותית שמסייעת",
+          text: "מכינה, מסכמת וממליצה. הצוותים שלכם מאשרים את ההחלטות החשובות ושומרים על הקשר האישי.",
+        },
+        {
+          title: "תמונת מצב משותפת",
+          text: "שיווק, מכירות ושירות לקוחות פועלים מתוך אותה היסטוריה בדיוק, המתורגמת לשפת האם של כל אחד.",
+        },
       ],
-      "controls": [
-        {
-          "title": "בקרת חשבונות מוקפדת",
-          "text": "תפקידים, הרשאות וגישה מוגדרת להגנה על מרחבי מכירות רגישים."
-        },
-        {
-          "title": "הצפנת נתונים",
-          "text": "הגנה על תכתובות ומידע באמצעות ארכיטקטורה התומכת בהצפנת AES-256."
-        },
-        {
-          "title": "תשתית מנוטרת",
-          "text": "תיעוד יומנים, הפרדת סביבות וניטור שוטף לצמצום סיכונים תפעוליים."
-        },
-        {
-          "title": "תאימות מתועדת",
-          "text": "ארגון המוכן לדרישות GDPR, SOC 2 ו-ISO בהתאם לרמת הפריסה."
-        }
-      ]
+      imageAlt: "צוות מכירות מקיים דיון סביב מערכת ה-CRM",
+      captionLead: "מבט אחד מרכזי",
+      captionText: "למעקב אחר השיחה, ההחלטות והשלב הבא.",
     },
-    "pricing": {
-      "kicker": "מחירים",
-      "title": "בחרו את מסלול ההתחייבות שלכם",
-      "text": "התחייבות ארוכה יותר – משתלמת יותר.",
-      "billing": {
-        "monthly": "חודשי",
-        "annual": "שנתי 15%−",
-        "biennial": "שנתיים 25%−"
+    results: {
+      kicker: "ההבטחה שלנו",
+      title: "מליד ועד תשלום, במערכת אחת אחודה.",
+      text: "הסוכנים משיבים, מסמיכים, מאתרים לקוחות, כותבים, מגייסים ועושים פולו-אפ – בזמן שהצוות שלכם מתמקד בסגירת עסקאות.",
+      steps: [
+        {
+          number: "01",
+          title: "ליד חדש נכנס",
+          text: "פרסום, אתר או LinkedIn",
+        },
+        {
+          number: "02",
+          title: "פנייה ראשונה תוך פחות מ-2 דקות",
+          text: "הודעה מותאמת אישית",
+        },
+        {
+          number: "03",
+          title: "הסמכת ליד",
+          text: "ציון (Score) המחושב בזמן אמת",
+        },
+        {
+          number: "04",
+          title: "הצעת מחיר ב-30 שניות",
+          text: "מסמך שנוצר אוטומטית",
+        },
+        {
+          number: "05",
+          title: "שולם ונגבה",
+          text: "מעקב אוטומטי",
+        },
+      ],
+      stats: [
+        {
+          value: "39 000 €",
+          label: "נחסכים / לאיש מכירות / בשנה",
+        },
+        {
+          value: "+30%",
+          label: "המרה מליד למכירה",
+        },
+        {
+          value: "+15%",
+          label: "פגישות שנקבעו / שיחות",
+        },
+        {
+          value: "50+",
+          label: "לידים מוסמכים / שבוע",
+        },
+      ],
+      note: "יעדים מתוך המצגת המסחרית, למדידה והתאמה בהתאם לשימוש בפועל.",
+    },
+    compare: {
+      kicker: "השוואת שוק",
+      title: "למה Heroes One משנה את כללי המשחק",
+      text: "פלטפורמה מאוחדת במקום אוסף של כלים מבוזרים ותוספים.",
+      headers: ["יכולת", "Heroes One", "Salesforce", "HubSpot", "Pipedrive"],
+      rows: [
+        ["CRM שלם ומובנה", "✓", "✓", "✓", "✓"],
+        ["סוכני AI ללא הגבלה", "✓", "חלקי", "חלקי", "חלקי"],
+        ["אפס הזנה ידנית", "✓", "חלקי", "חלקי", "חלקי"],
+        ["אימון ומשוב בלייב במהלך שיחות", "✓", "חלקי", "חלקי", "—"],
+        ["התחלת עבודה תוך פחות מ-10 דקות", "✓", "—", "חלקי", "חלקי"],
+        ["תוכנית חינמית ללא צורך בכרטיס אשראי", "✓", "—", "חלקי", "—"],
+      ],
+      note: "השוואה אינדיקטיבית על בסיס מידע פומבי מתוך החומר השיווקי ל-2025/2026. יש לאמת לפני פרסום.",
+    },
+    security: {
+      kicker: "אבטחה ותאימות",
+      title: "אבטחה המיועדת להגנה על נתוני מכירות רגישים.",
+      text: "Heroes One מרכז את התקשורת, הלידים והיסטוריית הלקוחות עם בקרות גישה מחמירות, תיעוד מלא וארכיטקטורה המותאמת לסטנדרטים הארגוניים המחמירים ביותר.",
+      badges: ["GDPR / RGPD", "SOC 2 ready", "AES-256", "ISO 27001 ready", "SSO", "יומני ביקורת"],
+      controls: [
+        {
+          title: "בקרת חשבונות מוקפדת",
+          text: "תפקידים, הרשאות וגישה מוגדרת להגנה על מרחבי מכירות רגישים.",
+        },
+        {
+          title: "הצפנת נתונים",
+          text: "הגנה על תכתובות ומידע באמצעות ארכיטקטורה התומכת בהצפנת AES-256.",
+        },
+        {
+          title: "תשתית מנוטרת",
+          text: "תיעוד יומנים, הפרדת סביבות וניטור שוטף לצמצום סיכונים תפעוליים.",
+        },
+        {
+          title: "תאימות מתועדת",
+          text: "ארגון המוכן לדרישות GDPR, SOC 2 ו-ISO בהתאם לרמת הפריסה.",
+        },
+      ],
+    },
+    pricing: {
+      kicker: "מחירים",
+      title: "בחרו את מסלול ההתחייבות שלכם",
+      text: "התחייבות ארוכה יותר – משתלמת יותר.",
+      billing: {
+        monthly: "חודשי",
+        annual: "שנתי 15%−",
+        biennial: "שנתיים 25%−",
       },
-      "recommended": "מומלץ",
-      "customPrice": "בהתאמה אישית",
-      "perUserMonth": " /משתמש/חודש",
-      "ctaFree": "התחילו בחינם",
-      "ctaCustom": "צרו קשר עם הצוות",
-      "ctaChoose": "בחרו במסלול זה",
-      "securityNote": "תשלום מאובטח וחיוב מחזורי לאחר אישור המסלול שנבחר.",
-      "plans": [
+      recommended: "מומלץ",
+      customPrice: "בהתאמה אישית",
+      perUserMonth: " /משתמש/חודש",
+      ctaFree: "התחילו בחינם",
+      ctaCustom: "צרו קשר עם הצוות",
+      ctaChoose: "בחרו במסלול זה",
+      securityNote: "תשלום מאובטח וחיוב מחזורי לאחר אישור המסלול שנבחר.",
+      plans: [
         {
-          "name": "Solo",
-          "desc": "לעצמאיים והתנסות ראשונית",
-          features: ["כל האפשרויות וממשקי API כלולים בחינם, כולל 1000 לידים, לקוחות פוטנציאליים ולקוחות"]
+          name: "Solo",
+          desc: "לעצמאיים והתנסות ראשונית",
+          features: [
+            "כל האפשרויות וממשקי API כלולים בחינם, כולל 1000 לידים, לקוחות פוטנציאליים ולקוחות",
+          ],
         },
         {
-          "name": "TPE",
-          "desc": "פחות מ-10 עובדים",
-          features: ["הכול כלול ומספר הרשומות ללא הגבלה"]
+          name: "TPE",
+          desc: "פחות מ-10 עובדים",
+          features: ["הכול כלול ומספר הרשומות ללא הגבלה"],
         },
         {
-          "name": "ETI / Groupe",
-          "desc": "מעל 50 עובדים",
-          features: ["מנהל אינטגרציה ייעודי", "שרת עצמאי", "ביקורת מקדימה בחינם"]
-        }
-      ]
-    },
-    "testimonial": {
-      "kicker": "שביעות רצון לקוחות",
-      "title": "המשתמשים הראשונים משתפים בחוויה שלהם",
-      "text": "",
-      "quote": "«בשבוע הראשון, ARCHER הביא לי 23 לידים מוסמכים. בשבוע השני כבר סגרתי 2 לקוחות חדשים.»",
-      "attribution": "ז'רום ד. · תחום הנדל\"ן · השם והתמונה להמחשה · עדות משלב הבטא, לאימות לפני פרסום",
-      "score": "4,9/5",
-      "scoreLabel": "שביעות רצון מדווחת בבטא"
-    },
-    "awards": {
-      "kicker": "הכרה בינלאומית",
-      "title": "חזון עולמי, עם תוצאות בשטח.",
-      "text": "",
-      "items": [
-        "חדשנות ב-AI",
-        "פרודוקטיביות",
-        "מצוינות SaaS"
+          name: "ETI / Groupe",
+          desc: "מעל 50 עובדים",
+          features: ["מנהל אינטגרציה ייעודי", "שרת עצמאי", "ביקורת מקדימה בחינם"],
+        },
       ],
-      "status": "לאימות"
     },
-    "cta": {
-      "title": "סוכני AI ללא הגבלה",
-      "text": "שיחה קצרה של 30 דקות כדי להתאים את Heroes One בדיוק לצרכים שלכם.",
-      "button": "תיאום פגישה"
+    testimonial: {
+      kicker: "שביעות רצון לקוחות",
+      title: "המשתמשים הראשונים משתפים בחוויה שלהם",
+      text: "",
+      quote:
+        "«בשבוע הראשון, ARCHER הביא לי 23 לידים מוסמכים. בשבוע השני כבר סגרתי 2 לקוחות חדשים.»",
+      attribution:
+        "ז'רום ד. · תחום הנדל\"ן · השם והתמונה להמחשה · עדות משלב הבטא, לאימות לפני פרסום",
+      score: "4,9/5",
+      scoreLabel: "שביעות רצון מדווחת בבטא",
     },
-    "footer": {
-      "description": "ה-CRM מבוסס AI הכל-באחד לאוטומציה של איתור לידים, הסמכה, מעקב לקוחות והאצת הגבייה.",
-      "highlights": [
-        "סוכני AI ללא הגבלה",
-        "עמידה בתקני אבטחה ותאימות",
-        "זמין ב-11 שפות"
+    awards: {
+      kicker: "הכרה בינלאומית",
+      title: "חזון עולמי, עם תוצאות בשטח.",
+      text: "",
+      items: ["חדשנות ב-AI", "פרודוקטיביות", "מצוינות SaaS"],
+      status: "לאימות",
+    },
+    cta: {
+      title: "סוכני AI ללא הגבלה",
+      text: "שיחה קצרה של 30 דקות כדי להתאים את Heroes One בדיוק לצרכים שלכם.",
+      button: "תיאום פגישה",
+    },
+    footer: {
+      description:
+        "ה-CRM מבוסס AI הכל-באחד לאוטומציה של איתור לידים, הסמכה, מעקב לקוחות והאצת הגבייה.",
+      highlights: ["סוכני AI ללא הגבלה", "עמידה בתקני אבטחה ותאימות", "זמין ב-11 שפות"],
+      cta: "תיאום דמו",
+      sections: [
+        {
+          title: "מוצר",
+          links: [
+            {
+              label: "סוכני AI",
+              href: "#agents",
+            },
+            {
+              label: "תוצאות",
+              href: "#results",
+            },
+            {
+              label: "השוואת CRM",
+              href: "#compare",
+            },
+            {
+              label: "מחירים",
+              href: "#pricing",
+            },
+          ],
+        },
+        {
+          title: "פתרונות",
+          links: [
+            {
+              label: "איתור לידים אוטומטי",
+              href: "#agents",
+            },
+            {
+              label: "אימון אנשי מכירות",
+              href: "#agents",
+            },
+            {
+              label: "שירות לקוחות",
+              href: "#agents",
+            },
+            {
+              label: "גבייה וניהול חובות",
+              href: "#agents",
+            },
+          ],
+        },
+        {
+          title: "חברה",
+          links: [
+            {
+              label: "תוכנית שותפים",
+              href: "#partners",
+            },
+            {
+              label: "אבטחה",
+              href: "#security",
+            },
+            {
+              label: "דמו מותאם אישית",
+              href: "#top",
+            },
+            {
+              label: "אינטגרציות",
+              href: "#integrations",
+            },
+          ],
+        },
+        {
+          title: "משאבים",
+          links: [
+            {
+              label: "פרטיות",
+              href: "#",
+            },
+            {
+              label: "תנאי שימוש",
+              href: "#",
+            },
+            {
+              label: "מידע משפטי",
+              href: "#",
+            },
+            {
+              label: "מרכז עזרה",
+              href: "#",
+            },
+          ],
+        },
       ],
-      "cta": "תיאום דמו",
-      "sections": [
-        {
-          "title": "מוצר",
-          "links": [
-            {
-              "label": "סוכני AI",
-              "href": "#agents"
-            },
-            {
-              "label": "תוצאות",
-              "href": "#results"
-            },
-            {
-              "label": "השוואת CRM",
-              "href": "#compare"
-            },
-            {
-              "label": "מחירים",
-              "href": "#pricing"
-            }
-          ]
-        },
-        {
-          "title": "פתרונות",
-          "links": [
-            {
-              "label": "איתור לידים אוטומטי",
-              "href": "#agents"
-            },
-            {
-              "label": "אימון אנשי מכירות",
-              "href": "#agents"
-            },
-            {
-              "label": "שירות לקוחות",
-              "href": "#agents"
-            },
-            {
-              "label": "גבייה וניהול חובות",
-              "href": "#agents"
-            }
-          ]
-        },
-        {
-          "title": "חברה",
-          "links": [
-            {
-              "label": "תוכנית שותפים",
-              "href": "#partners"
-            },
-            {
-              "label": "אבטחה",
-              "href": "#security"
-            },
-            {
-              "label": "דמו מותאם אישית",
-              "href": "#top"
-            },
-            {
-              "label": "אינטגרציות",
-              "href": "#integrations"
-            }
-          ]
-        },
-        {
-          "title": "משאבים",
-          "links": [
-            {
-              "label": "פרטיות",
-              "href": "#"
-            },
-            {
-              "label": "תנאי שימוש",
-              "href": "#"
-            },
-            {
-              "label": "מידע משפטי",
-              "href": "#"
-            },
-            {
-              "label": "מרכז עזרה",
-              "href": "#"
-            }
-          ]
-        }
-      ],
-      "copyright": "© 2026 Heroes One · כל הזכויות שמורות",
-      "legalLinks": [
-        "מדיניות פרטיות",
-        "עוגיות",
-        "סטטוס שירות"
-      ]
+      copyright: "© 2026 Heroes One · כל הזכויות שמורות",
+      legalLinks: ["מדיניות פרטיות", "עוגיות", "סטטוס שירות"],
     },
-    "contact": {
-      "title": "בואו נדבר על הפרויקט שלכם",
-      "text": "השאירו פרטים לתיאום הדגמה מותאמת אישית.",
-      "name": "שם",
-      "email": "דוא\"ל עסקי",
-      "company": "חברה",
-      "submit": "בקשת הדגמה",
-      "note": "טופס ההדגמה יחובר ישירות לצוות המכירות שלכם עם העלייה לאוויר."
-    }
+    contact: {
+      title: "בואו נדבר על הפרויקט שלכם",
+      text: "השאירו פרטים לתיאום הדגמה מותאמת אישית.",
+      name: "שם",
+      email: 'דוא"ל עסקי',
+      company: "חברה",
+      submit: "בקשת הדגמה",
+      note: "טופס ההדגמה יחובר ישירות לצוות המכירות שלכם עם העלייה לאוויר.",
+    },
   },
 };

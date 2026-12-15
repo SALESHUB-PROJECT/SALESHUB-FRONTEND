@@ -30,9 +30,7 @@ const logoSrc = "/heroes-one-logo.webp";
 import { LanguageMenu } from "@/components/site/LanguageMenu";
 import { SovereigntySection } from "@/components/site/SovereigntySection";
 import homeBackground from "@/assets/saleshub-home-background.jpg";
-import crmPreview from "@/assets/demo_crm.png";
-import crmMobilePreview from "@/assets/demo_crm_mobil.png";
-import analyticsDashboardPreview from "@/assets/Tableau_de_bord_analytique.png";
+import commandCenterPreview from "@/assets/centre-commandement-ia.png.asset.json";
 import agentPortraits from "@/assets/ai-agent-portraits.jpg";
 import teamCollaboration from "@/assets/team-collaboration.jpg";
 import agentArcher from "@/assets/2a1dfe43-a9e4-4249-9fa8-0045331666c8.png";
@@ -144,7 +142,8 @@ function LandingPage() {
         <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-5 lg:px-8">
           <a href="#top" aria-label={t.a11y.home} className="inline-flex items-center">
             <img
-              src={logoSrc} alt="Heroes One"
+              src={logoSrc}
+              alt="Heroes One"
               className="h-auto w-48 sm:w-60"
               width={1200}
               height={241}
@@ -165,8 +164,17 @@ function LandingPage() {
             <LanguageMenu
               value={lang}
               ariaLabel={t.a11y.chooseLanguage}
-              languages={Object.entries(translations).map(([code, value]) => ({ code, label: value.label }))}
-              onChange={(code) => { const v = code as keyof typeof translations; setLang(v); try { localStorage.setItem("saleshub-lang", v); } catch {} }}
+              languages={Object.entries(translations).map(([code, value]) => ({
+                code,
+                label: value.label,
+              }))}
+              onChange={(code) => {
+                const v = code as keyof typeof translations;
+                setLang(v);
+                try {
+                  localStorage.setItem("saleshub-lang", v);
+                } catch {}
+              }}
             />
             <Button size="sm" onClick={() => setContactOpen(true)}>
               {t.hero.primaryCta}
@@ -188,8 +196,17 @@ function LandingPage() {
               <LanguageMenu
                 value={lang}
                 ariaLabel={t.a11y.chooseLanguage}
-                languages={Object.entries(translations).map(([code, value]) => ({ code, label: value.label }))}
-                onChange={(code) => { const v = code as keyof typeof translations; setLang(v); try { localStorage.setItem("saleshub-lang", v); } catch {} }}
+                languages={Object.entries(translations).map(([code, value]) => ({
+                  code,
+                  label: value.label,
+                }))}
+                onChange={(code) => {
+                  const v = code as keyof typeof translations;
+                  setLang(v);
+                  try {
+                    localStorage.setItem("saleshub-lang", v);
+                  } catch {}
+                }}
               />
             </div>
             <div className="grid gap-4">
@@ -259,8 +276,8 @@ function LandingPage() {
 
         <div className="home-crm-zone relative px-5 pb-10 pt-4 sm:pt-5 lg:px-8 lg:pb-14 lg:pt-6">
           <figure
-            className="home-crm-preview relative mx-auto w-full max-w-xl pb-7 sm:max-w-2xl sm:pb-8 lg:max-w-[680px] lg:pb-9"
-            aria-label={t.a11y.crmPreview}
+            className="home-crm-preview relative mx-auto w-full max-w-3xl pb-7 sm:max-w-4xl sm:pb-8 lg:max-w-5xl lg:pb-9"
+            aria-label={t.a11y.commandCenter}
           >
             <div
               className="home-crm-halo absolute -inset-x-3 -bottom-2 top-6 rounded-[2rem]"
@@ -268,29 +285,11 @@ function LandingPage() {
             />
             <div className="home-crm-desktop relative z-10 overflow-hidden rounded-lg border border-border/80 bg-card shadow-2xl shadow-primary/18">
               <img
-                src={crmPreview}
-                alt={t.a11y.crmDesktop}
-                width={1366}
-                height={657}
-                className="w-full object-contain"
-              />
-            </div>
-            <div className="absolute -left-3 bottom-0 z-20 w-[46%] min-w-[150px] max-w-[290px] overflow-hidden rounded-lg border border-border/80 bg-card shadow-2xl shadow-primary/18 sm:-left-8 sm:bottom-1 lg:-left-20 lg:bottom-3">
-              <img
-                src={analyticsDashboardPreview}
-                alt={t.a11y.crmAnalytics}
-                width={1672}
+                src={commandCenterPreview.url}
+                alt={t.a11y.commandCenter}
+                width={1671}
                 height={941}
                 className="w-full object-contain"
-              />
-            </div>
-            <div className="home-crm-mobile absolute right-0 top-[58%] z-30 w-[24%] min-w-[100px] max-w-[144px] -translate-y-1/2 overflow-hidden rounded-[1.45rem] border-[7px] border-black bg-black shadow-2xl shadow-primary/22 sm:-right-2 lg:-right-6">
-              <img
-                src={crmMobilePreview}
-                alt={t.a11y.crmMobile}
-                width={332}
-                height={570}
-                className="w-full rounded-[0.9rem] object-contain"
               />
             </div>
           </figure>
@@ -392,7 +391,6 @@ function LandingPage() {
           </div>
         </div>
       </section>
-
 
       <section className="border-b border-border bg-card py-28">
         <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
@@ -670,7 +668,6 @@ function LandingPage() {
             <div>
               <p className="text-xs font-extrabold text-gold">{t.awards.kicker}</p>
               <h2 className="mt-3 text-3xl font-bold sm:text-5xl">{t.awards.title}</h2>
-
             </div>
             <div className="grid grid-cols-3 gap-3">
               {t.awards.items.map((award, index) => (
@@ -783,7 +780,6 @@ function LandingPage() {
           </div>
         </div>
       </section>
-
 
       <SiteFooter />
 
