@@ -30,6 +30,7 @@ export type Database = {
           sector: string | null
           team_size: string | null
         }
+        ComputedFields: never
         Insert: {
           company?: string | null
           country?: string | null
