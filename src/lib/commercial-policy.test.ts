@@ -16,4 +16,8 @@ describe('Validated offer entitlements', () => {
   test('Partner training is free and unlimited', () => { deepStrictEqual(policy.partners.training, { price: 0, limit: null }); });
   test('Partner certification is free and unlimited', () => { deepStrictEqual(policy.partners.certification, { price: 0, limit: null }); });
   test('Partner access is free and unlimited', () => { deepStrictEqual(policy.partners.access, { price: 0, limit: null }); });
+  test('Dedicated server is available, as approved in the Enterprise offer', () => { deepStrictEqual(policy.deployment.dedicatedServer, 'available'); });
+  test('Private cloud, on-premise and private AI stay subject to a technical study until confirmed', () => {
+    deepStrictEqual([policy.deployment.privateCloud, policy.deployment.onPremise, policy.deployment.privateAi], ['study', 'study', 'study']);
+  });
 });

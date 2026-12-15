@@ -14,3 +14,4 @@ Brand identity (name, contacts, legal identifiers) is read from `src/lib/company
 
 Validated commercial entitlements live in `src/lib/commercial-policy.ts` with focused tests, so translated offer copy stays aligned with the approved rules.
 The international contact directory is shared by the office cards and interactive map, so selecting a city always displays the matching address.
+The homepage private-infrastructure block keeps its copy for every language in `src/lib/sovereignty.ts` (not in `translations.ts`) and reads which deployment modes are available from `commercialPolicy.deployment`, so availability badges change in one tested place.

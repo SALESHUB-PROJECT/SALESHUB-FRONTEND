@@ -28,6 +28,7 @@ import { Button } from "@/components/ui/button";
 import { SiteFooter } from "@/components/site/SiteFooter";
 const logoSrc = "/heroes-one-logo.webp";
 import { LanguageMenu } from "@/components/site/LanguageMenu";
+import { SovereigntySection } from "@/components/site/SovereigntySection";
 import homeBackground from "@/assets/saleshub-home-background.jpg";
 import crmPreview from "@/assets/demo_crm.png";
 import crmMobilePreview from "@/assets/demo_crm_mobil.png";
@@ -494,6 +495,8 @@ function LandingPage() {
           <p className="mt-4 text-xs text-muted-foreground">{t.compare.note}</p>
         </div>
       </section>
+
+      <SovereigntySection lang={lang} onContact={() => setContactOpen(true)} />
 
       <section
         id="security"

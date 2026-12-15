@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Ajouter le bloc « Vos données. Votre serveur. Votre contrôle. » sur l’accueil (3 déploiements, IA privée, secteurs, sécurité, animation, appels à l’action) dans les 11 langues
+- [x] Afficher la gamme Heroes One Cloud / Private / Sovereign, sans prix, sur devis
+
 - [x] Corriger les offres Solo, TPE et ETI / Groupe et les mentions d’agents illimités
 - [x] Préciser la gratuité illimitée du programme partenaire et le placer juste avant le pied de page
 - [x] Supprimer les deux phrases demandées et reprendre l’agencement, la carte et les adresses Contact
